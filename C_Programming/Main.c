@@ -1137,3 +1137,22 @@
 // }
 
 
+
+#include <stdio.h>
+int main(void)
+{
+  //  printf("Hello World");
+  char str[12]="Hello World";
+  //printf("%s",str);
+  //String reviers 
+  int len=sizeof(str);
+  int i=0;
+for( i=len ;i>0;i--)
+{
+
+ printf("%c",str[i]);
+}
+ printf("%c",str[i]);
+
+    return 0;
+}
