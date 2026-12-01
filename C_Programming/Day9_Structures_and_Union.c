@@ -111,3 +111,61 @@
 
 
 //Union 
+//  #include <stdio.h>
+
+//  struct Friend
+//  {
+//     char name[];
+//     int ph_num[];
+//     float house_num;
+//  }f1,f2,f3;
+//  int main(void)
+//  {
+    
+//     return 0;
+//  }
+
+ #include <stdio.h>
+
+struct Friend
+{
+    char name[50];
+    char ph_num[15];
+    int house_num;
+} f1, f2, f3;
+
+// Function 1
+void friend1(void)
+{
+    printf("Enter Friend 1 details:\n");
+    scanf("%49s %14s %d", f1.name, f1.ph_num, &f1.house_num);
+}
+
+// Function 2
+void friend2(void)
+{
+    printf("Enter Friend 2 details:\n");
+    scanf("%49s %14s %d", f2.name, f2.ph_num, &f2.house_num);
+}
+
+// Function 3
+void friend3(void)
+{
+    printf("Enter Friend 3 details:\n");
+    scanf("%49s %14s %d", f3.name, f3.ph_num, &f3.house_num);
+}
+
+int main(void)
+{
+    friend1();
+    friend2();
+    friend3();
+
+    printf("\nFriend Details:\n");
+
+    printf("%s %s %d\n", f1.name, f1.ph_num, f1.house_num);
+    printf("%s %s %d\n", f2.name, f2.ph_num, f2.house_num);
+    printf("%s %s %d\n", f3.name, f3.ph_num, f3.house_num);
+
+    return 0;
+}
